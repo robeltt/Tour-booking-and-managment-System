@@ -1,0 +1,382 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+.page-top {
+  position: relative;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+}
+
+.navbar.navbar-right-only {
+  justify-content: flex-end;
+}
+
+.nav-left {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-left a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.nav-left a:hover {
+  text-decoration: underline;
+}
+
+.nav-right .btn-nav {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.nav-right .btn-nav:hover {
+  background-color: #0056b3;
+}
+
+.hero {
+  width: 100%;
+  height: 40vh;
+  min-height: 220px;
+  max-height: 360px;
+  background-image: url("hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.welcome-admin {
+  position: absolute;
+  left: 32px;
+  bottom: 24px;
+  padding: 16px 30px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #ffffff;
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.welcome-admin-text {
+  font-size: 2.4rem;
+}
+
+.welcome-admin-emoji {
+  font-size: 2.8rem;
+  margin-left: 12px;
+}
+
+.title-section {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 20px 24px;
+  width: min(720px, 90%);
+  margin: -150px auto 100px auto;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.title-section h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.8rem;
+}
+
+.title-section p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #555;
+}
+
+.container {
+  width: min(1000px, 92%);
+  margin: 0 auto 40px auto;
+}
+
+.container > h1,
+.container > h2,
+.container > h3 {
+  margin-top: 0;
+  color: #222222;
+}
+
+.container > p {
+  color: #555555;
+}
+
+.tour-card,
+.admin-card {
+  background-color: #ffffff;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  border: 1px solid #dde2eb;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
+}
+
+.tour-card h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #111827;
+}
+
+.tour-card h3,
+.admin-card h3 {
+  margin-top: 0;
+}
+
+.tour-card p,
+.admin-card p {
+  margin-bottom: 10px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+.form-box {
+  width: 560px;
+  max-width: 100%;
+  margin: 8px auto 28px;
+  background-color: #ffffff;
+  padding: 22px 24px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.form-box label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.tours-search-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.tours-search-box .tours-search-input {
+  flex: 1 1 220px;
+}
+
+.tours-search-box .tours-search-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.form-box .btn {
+  margin-top: 10px;
+  margin-right: 8px;
+}
+.input,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #cccccc;
+  font-size: 0.95rem;
+}
+
+input[name="description"],
+input[name$="_description"] {
+  height: 80px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.msg {
+  background-color: #ffe6e6;
+  border: 1px solid #ffb3b3;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #a11;
+}
+
+.line-price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.line-label {
+  flex: 1 1 auto;
+  font-size: 0.95rem;
+}
+
+.line-input {
+  flex: 0 0 150px;
+}
+
+.line-input-wide {
+  flex: 1 1 auto;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+.small-text {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.small-text a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.small-text a:hover {
+  text-decoration: underline;
+}
+
+.hint-inline {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-left: 8px;
+}
+
+.booking-tour-name {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.booking-total-price {
+  margin: 0;
+}
+
+.hotel-choice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.hotel-choice-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  background: #fafafa;
+}
+.hotel-choice-option:hover,
+.hotel-choice-card:hover {
+  background: #f0f4f8;
+  border-color: #ccc;
+}
+.hotel-choice-option input[type="radio"] {
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+.hotel-choice-label {
+  font-weight: 500;
+}
+.hotel-choice-details {
+  flex: 1;
+}
+.hotel-choice-details p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #444;
+}
+.hotel-choice-details strong {
+  font-size: 1.05rem;
+  color: #111;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
