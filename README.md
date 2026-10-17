@@ -1,6 +1,6 @@
 # Tour Management and Booking System
 
-![Tour Management and Booking System home page](hero.png)
+![Tour Management and Booking System home page](home.jpg)
 
 
 A database-driven web application for browsing, managing and booking guided tours. Visitors can explore tours and destinations, customers can book tours with an optional hotel and add-on services, and administrators manage the whole catalogue and see every booking.
